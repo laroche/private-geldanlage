@@ -250,7 +250,6 @@ VIX Hedge von Sweet Bobby
 Tom King Trades
 ---------------
 
-- <https://mrtoptick.com/income-navigator/>
 - <https://www.youtube.com/@TommKing13/videos>
 - [1-1-2 Strategy](https://www.youtube.com/watch?v=hfjMoW0RyC0)
    - [1-1-2 Bear Trap using /ES options](https://www.youtube.com/watch?v=SLs6yGXoFx4)
@@ -581,6 +580,22 @@ Broken Wing Butterfly (BWB)
 - [Nichol Hermel: Butterfly Spread Pricing](https://www.youtube.com/watch?v=dhjGc5wtmHY)
 - [Broken Wing Butterfly from Brent Osachoff](https://www.youtube.com/watch?v=AJp2gleqnz8)
 - [Broken Wing Butterfly from dtoptions](https://www.youtube.com/watch?v=YVdz4xhorjo)
+
+
+BWB, 1-1-1, calendars from MRTOPPICK (Igor)
+-------------------------------------------
+
+- <https://mrtoptick.com/>
+   - <https://www.youtube.com/@MRTOPTICK/videos>
+- [BWB Adjustments from MRTOPTICK](https://www.youtube.com/watch?v=YdgtjBPdLIs)
+   - Add another BWB or a 1-1-1 or a calendar?
+- [Buy Long Put from BWB to change into calendar trade with less risk](https://www.youtube.com/watch?v=vraIrCnyuyI)
+   - <https://www.youtube.com/watch?v=kd5me3DXnKY>
+- [Roll in long puts with additional credit](https://www.youtube.com/watch?v=Klt2cu6djrc)
+- 112 Bear Trap, change into Black Swan Hedge
+   - <https://www.youtube.com/watch?v=2f3gu_1icOI>
+   - <https://www.youtube.com/watch?v=WhRfmvJHr4w>
+   - Buy back the short puts late in the cycle. Hedge for newer setup trades.
 
 
 laddered put ratio spreads by Derek Taylor (dtoptions)
