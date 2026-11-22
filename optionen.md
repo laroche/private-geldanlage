@@ -369,20 +369,25 @@ Zoheb Noormohamed: 1-1-1
      You will now have two naked short puts and higher risk and margin requirement.
 
 
-Karl Domm: 122 Crash-Proof Structure (PL5 Pro)
+Karl Domm: 122 Crash-Proof Structure (PL5)
 ----------------------------------------------
 
 - <https://www.youtube.com/watch?v=YCFgBNJyzqk>
 - <https://www.youtube.com/watch?v=GVG9N9hnewY>
+- <https://www.youtube.com/watch?v=tHqivYovugM>
 - Modified hedged Broken Wing Butterfly, designed to neutralize Gamma risk.
    - Gamma near zero and also delta near zero.
 - Flat upper line. No negative drag when market rallies higher.
-- Long downside runway. Extra long puts create positive gamma in crashes.
+- Long downside runway. Extra long put creates positive gamma in crashes.
 - Enter rules:
+   - SPX (with Portfolio Margin) or /ES Futures (with Span Margin)
    - 100-150 DTE
    - Buy 1 Long Put at -30 Delta
    - Sell 2 Short Puts at -18 Delta
    - Buy 2 Long Puts at -3 Delta
+- Exit rule with SPX: $2.50 profit target, Stop loss: $10
+   - Average Days In Trade (DIT): 9.6
+- PL5 Pro: available for purchase
 
 
 Slingshot Hedge (SH) von Luc van Hof
@@ -575,6 +580,7 @@ Broken Wing Butterfly (BWB)
 - [BWB from tastylive](https://www.youtube.com/watch?v=d5hbaFmUmwg)
 - [Nichol Hermel: Butterfly Spread Pricing](https://www.youtube.com/watch?v=dhjGc5wtmHY)
 - [Broken Wing Butterfly from Brent Osachoff](https://www.youtube.com/watch?v=AJp2gleqnz8)
+- [Broken Wing Butterfly from dtoptions](https://www.youtube.com/watch?v=YVdz4xhorjo)
 
 
 laddered put ratio spreads by Derek Taylor (dtoptions)
