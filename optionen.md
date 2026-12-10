@@ -10,6 +10,7 @@ Options-Schulungen
 - <https://www.edgeseeker.io/>
    - <https://www.youtube.com/@OptionsMasteryEdge/videos>
 - <https://optiverse.io/>
+   - [Rocco Cannizzaro: Advanced Option Trading Platform Features](https://www.youtube.com/watch?v=iKQ6KV3XzYQ&t=39s)
 - <https://www.tastylive.com/>
    - <https://www.youtube.com/@tastytrade_/videos>
 - <https://aeromir.com/>
@@ -40,7 +41,7 @@ Options-Schulungen
    - <https://www.youtube.com/@EichhornCoaching/videos>
 - <https://optionalpha.com/>
    - <https://www.youtube.com/@OptionAlpha/videos>
-- [https://tradersfly.com/](https://tradersfly.com/)
+- <https://tradersfly.com/>
 - <https://twitter.com/TheTradeBuster> - David Sun
    - <https://www.thetradebusters.com/>
    - <https://docs.google.com/spreadsheets/d/1IevLq9tkwZHxxdX2jWizaS4VC_NtaGUFlridHcNAjPI/edit#gid=1743608033>
@@ -582,8 +583,8 @@ Broken Wing Butterfly (BWB)
 - [Broken Wing Butterfly from dtoptions](https://www.youtube.com/watch?v=YVdz4xhorjo)
 
 
-BWB, 1-1-1, calendars from MRTOPPICK (Igor)
--------------------------------------------
+BWB, 1-1-1, calendars from MRTOPTICK (Igor, partner of Tom King)
+----------------------------------------------------------------
 
 - <https://mrtoptick.com/>
    - <https://www.youtube.com/@MRTOPTICK/videos>
